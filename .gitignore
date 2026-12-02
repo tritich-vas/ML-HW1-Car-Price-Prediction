@@ -7,3 +7,5 @@ venv/
 .env.*
 predictions.csv
 HW1_Regression_with_inference_base.ipynb
+.streamlit/secrets.toml
+.pytest_cache/
