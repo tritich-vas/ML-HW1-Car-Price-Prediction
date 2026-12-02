@@ -2,6 +2,8 @@
 
 Работа Самсонова В. Домашнее задание по машинному обучению.
 
+[Открыть Streamlit-приложение](https://ml-hw1-car-price-prediction-gji95edlg5lusvxn4eiym4.streamlit.app/)
+
 В работе сравнил линейную регрессию, Lasso, ElasticNet и Ridge. Итоговая модель использует числовые и категориальные признаки. Для неё сделал Streamlit-приложение с формой машины, загрузкой CSV, графиками данных и коэффициентов.
 
 ## Файлы
@@ -167,5 +169,7 @@ python -m unittest discover -s tests -v
 Проверены расчёт одной машины через форму, изменение прогноза при изменении мощности, расчёт трёх машин из примера и отображение всех 23 коэффициентов. Предсказания интерфейса совпадают с прямым вызовом сохранённой модели. Форма, EDA и график весов также просмотрены в браузере.
 
 ### Публикация в Streamlit Community Cloud
+
+Приложение: [ml-hw1-car-price-prediction-gji95edlg5lusvxn4eiym4.streamlit.app](https://ml-hw1-car-price-prediction-gji95edlg5lusvxn4eiym4.streamlit.app/).
 
 Настройки приложения: репозиторий `tritich-vas/ML-HW1-Car-Price-Prediction`, ветка `main`, файл `app.py`, Python 3.13. Для работы нужны только пакеты из `requirements.txt`; секреты приложению не требуются.
